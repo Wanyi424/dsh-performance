@@ -13,7 +13,7 @@
   "bugs": {
     "url": "https://github.com/Wanyi424/dsh-performance/issues"
   },
-  "engines": { "node": ">=22", "dsh": "^0.2.0-rc.2" },
+  "engines": { "node": ">=22", "dsh": "^0.2.0-rc.2 || ^0.3.0-0" },
   "os": ["win32"],
   "icon": "./icon.svg",
   "exports": { ".": "./lib/host.js", "./client": "./lib/client.js", "./package.json": "./package.json", "./locale/*.json": "./locale/*.json" },
