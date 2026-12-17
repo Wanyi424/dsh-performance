@@ -1,6 +1,6 @@
 {
   "name": "dsh-performance",
-  "version": "0.7.3",
+  "version": "0.7.4",
   "description": "小而美？看清 DSH 的 CPU、内存与卡顿：按插件、终端、MCP 拆分占用，对照卡顿时刻，复制诊断报告。仅限 Windows x64。",
   "type": "module",
   "license": "MIT",
@@ -13,7 +13,7 @@
   "bugs": {
     "url": "https://github.com/Wanyi424/dsh-performance/issues"
   },
-  "engines": { "node": ">=22", "dsh": "^0.2.0-rc.2" },
+  "engines": { "node": ">=22", "dsh": "*" },
   "os": ["win32"],
   "icon": "./icon.svg",
   "exports": { ".": "./lib/host.js", "./client": "./lib/client.js", "./package.json": "./package.json", "./locale/*.json": "./locale/*.json" },
